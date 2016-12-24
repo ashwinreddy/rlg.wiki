@@ -9,7 +9,7 @@
 - [ ] Allow mix-and-match for robots and tasks
 - [ ] Develop code to facilitate transfer learning (group tasks by similarity)
 - [ ] Implement various RL algorithms as benchmarks
-- [ ] Incorporate a build system like Buck or Make
+- [ ] Incorporate a build system like Buck or Make or Tup
 - [ ] Figure out how to "score" algorithms for evaluation
 - [ ] Publish to HackerNews
 - [ ] Incorporate TrajOpt, GPS, RLLab, etc.

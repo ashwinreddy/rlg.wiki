@@ -13,12 +13,15 @@ The idea is that RLG should provide users with different tasks and robots and a 
 
 ##Tasks/Robots/Agents
 Tasks:
+
 1. Door (custom made)
 2. Beam balance
 3. Lift Can (using MuJoCo example XML file)
 4. Obstacle Course
 5. Snake
+
 Robots (many of these were taken from the [MuJoCo Resources](www.mujoco.org/forum/index.php?resources/), although some needed slight edits to work):
+
 1. Atlas (Virtual and v5)
 2. Barrett hand
 3. Baxter
@@ -27,8 +30,9 @@ Robots (many of these were taken from the [MuJoCo Resources](www.mujoco.org/foru
 6. Jaco
 7. PR2
 8. Sandia Hand
+
 Agents:
-1. `DefaultAgent` simply samples from the action space (i.e: acts randomly)
+`DefaultAgent` simply samples from the action space (i.e: acts randomly)
 
 ##Installation
 Coming soon...

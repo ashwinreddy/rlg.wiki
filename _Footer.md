@@ -1,1 +1,2 @@
-RLG was created by Ashwin Reddy as part of a Synopsys science research project
+
+***

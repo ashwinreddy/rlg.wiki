@@ -11,3 +11,5 @@
 - [ ] Implement various RL algorithms as benchmarks
 - [ ] Incorporate a build system like Buck or Make
 - [ ] Figure out how to "score" algorithms for evaluation
+- [ ] Publish to HackerNews
+- [ ] Incorporate TrajOpt, GPS, RLLab, etc.

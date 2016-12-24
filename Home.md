@@ -2,6 +2,9 @@ Welcome to the RLG Wiki!
 
 Here you can find more detailed information about the Robot Learning Gym.
 
+##Installation
+Clone this repository and run `sudo pip install .` in the home directory.
+
 ##About
 RLG deals with three facets of robot learning:
 
@@ -33,6 +36,3 @@ Robots (many of these were taken from the [MuJoCo Resources](www.mujoco.org/foru
 
 Agents:
 `DefaultAgent` simply samples from the action space (i.e: acts randomly)
-
-##Installation
-Coming soon...

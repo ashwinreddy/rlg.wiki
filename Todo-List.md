@@ -10,3 +10,4 @@
 - [ ] Develop code to facilitate transfer learning (group tasks by similarity)
 - [ ] Implement various RL algorithms as benchmarks
 - [ ] Incorporate a build system like Buck or Make
+- [ ] Figure out how to "score" algorithms for evaluation

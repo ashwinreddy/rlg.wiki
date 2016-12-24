@@ -16,8 +16,8 @@ Tasks:
 
 1. Door (custom made)
 2. Beam balance
-3. Lift Can (using MuJoCo example XML file)
-4. Obstacle Course (from [here](https://github.com/cbfinn/gps/blob/master/mjc_models/obstacle_course.xml)
+3. Lift Can (using MuJoCo [example](http://www.mujoco.org/book/file/example.xml) XML file)
+4. [Obstacle Course](https://github.com/cbfinn/gps/blob/master/mjc_models/obstacle_course.xml)
 5. Snake
 
 Robots (many of these were taken from the [MuJoCo Resources](www.mujoco.org/forum/index.php?resources/), although some needed slight edits to work):

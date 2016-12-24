@@ -36,3 +36,6 @@ Robots (many of these were taken from the [MuJoCo Resources](www.mujoco.org/foru
 
 Agents:
 `DefaultAgent` simply samples from the action space (i.e: acts randomly)
+
+***
+Tested on Ubuntu 14.04 LTS

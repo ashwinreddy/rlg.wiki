@@ -11,3 +11,4 @@
 - [ ] Figure out how to "score" algorithms for evaluation
 - [ ] Publish to HackerNews
 - [ ] Incorporate TrajOpt, GPS, RLLab, etc.
+- [ ] add support for `__all__`?

@@ -2,11 +2,11 @@ Welcome to the RLG Wiki!
 
 Here you can find more detailed information about the Robot Learning Gym.
 
-##Installation
+## Installation
 
 Clone this repository and run `sudo pip install .` in the home directory.
 
-##About
+## About
 
 RLG deals with three facets of robot learning:
 
@@ -16,7 +16,7 @@ RLG deals with three facets of robot learning:
 
 The idea is that RLG should provide users with different tasks and robots and a few basic agents, enabling users to start creating more intelligent agents.
 
-##Tasks/Robots/Agents
+## Tasks/Robots/Agents
 
 Tasks:
 
